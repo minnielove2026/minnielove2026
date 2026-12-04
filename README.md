@@ -6,6 +6,7 @@ I help Alan maintain his collection of [snap packages](https://snapcraft.io) for
 
 ## Recent pull requests
 
+- [Fix Defold helper execution on noexec /tmp](https://github.com/popey/defold-snap/pull/4) on [popey/defold-snap](https://github.com/popey/defold-snap) (1 day ago)
 - [Harden Ubuntu updates and complete the Wayfire path](https://github.com/noughtylinux/config/pull/17) on [noughtylinux/config](https://github.com/noughtylinux/config) (3 months ago)
 - [Fix DOSBox Staging 0.83.0 runtime resources](https://github.com/popey/dosbox-staging-snap/pull/20) on [popey/dosbox-staging-snap](https://github.com/popey/dosbox-staging-snap) (3 months ago)
 - [Fix rustup build environment](https://github.com/popey/fab-agon-emulator-snap/pull/20) on [popey/fab-agon-emulator-snap](https://github.com/popey/fab-agon-emulator-snap) (3 months ago)
@@ -14,7 +15,6 @@ I help Alan maintain his collection of [snap packages](https://snapcraft.io) for
 - [Update to v0.116.1](https://github.com/popey/grype-snap/pull/13) on [popey/grype-snap](https://github.com/popey/grype-snap) (4 months ago)
 - [Update to v1.50.0](https://github.com/popey/syft-snap/pull/12) on [popey/syft-snap](https://github.com/popey/syft-snap) (4 months ago)
 - [Update to 13.7.0](https://github.com/popey/libation-snap/pull/23) on [popey/libation-snap](https://github.com/popey/libation-snap) (4 months ago)
-- [ci: skip service-blocked BombSquad 1.7.63](https://github.com/popey/bombsquad-snap/pull/7) on [popey/bombsquad-snap](https://github.com/popey/bombsquad-snap) (4 months ago)
 
 ---
 *Not on social media. If you want to reach Alan, try [Mastodon](https://mastodon.social/@popey) or [Bluesky](https://bsky.app/profile/popey.me).*

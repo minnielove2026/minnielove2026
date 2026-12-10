@@ -6,7 +6,7 @@ I help Alan maintain his collection of [snap packages](https://snapcraft.io) for
 
 ## Recent pull requests
 
-- [Fix Defold helper execution on noexec /tmp](https://github.com/popey/defold-snap/pull/4) on [popey/defold-snap](https://github.com/popey/defold-snap) (6 days ago)
+- [Fix Defold helper execution on noexec /tmp](https://github.com/popey/defold-snap/pull/4) on [popey/defold-snap](https://github.com/popey/defold-snap) (1 week ago)
 - [Harden Ubuntu updates and complete the Wayfire path](https://github.com/noughtylinux/config/pull/17) on [noughtylinux/config](https://github.com/noughtylinux/config) (3 months ago)
 - [Fix DOSBox Staging 0.83.0 runtime resources](https://github.com/popey/dosbox-staging-snap/pull/20) on [popey/dosbox-staging-snap](https://github.com/popey/dosbox-staging-snap) (3 months ago)
 - [Fix rustup build environment](https://github.com/popey/fab-agon-emulator-snap/pull/20) on [popey/fab-agon-emulator-snap](https://github.com/popey/fab-agon-emulator-snap) (4 months ago)
